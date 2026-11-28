@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 940 755" role="img" aria-labelledby="title desc">
+<title id="title">Engskolens teknologiske muligheder</title>
+<desc id="desc">Farverig illustration af KUBO, Ozobot, Blue-Bot, VR-briller, 3D-print og digitale fortællinger.</desc>
+<defs>
+ <linearGradient id="wheel" x1="0" x2="1" y2="1"><stop stop-color="#54aaf9"/><stop offset="1" stop-color="#155bcb"/></linearGradient>
+ <linearGradient id="kubo" x1=".2" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".8" stop-color="#e0e8ed"/><stop offset="1" stop-color="#a3b3c6"/></linearGradient>
+ <linearGradient id="clear" x1="0" x2=".8" y2="1"><stop stop-color="#e5f9ff" stop-opacity=".93"/><stop offset=".5" stop-color="#90c9ee" stop-opacity=".68"/><stop offset="1" stop-color="#3794d7" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="puck" x1=".2" x2=".8" y2="1"><stop stop-color="#e7edf1"/><stop offset=".48" stop-color="#79848f"/><stop offset="1" stop-color="#273642"/></linearGradient>
+ <linearGradient id="print" x1="0" x2="1" y2="1"><stop stop-color="#3d5057"/><stop offset="1" stop-color="#182733"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fdfaff"/><stop offset="1" stop-color="#dfeeff"/></linearGradient>
+ <filter id="drop" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="13" stdDeviation="14" flood-color="#31654d" flood-opacity=".17"/></filter>
+ <filter id="small" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#1f4d52" flood-opacity=".16"/></filter>
+</defs>
+<!-- foliage: a reference to the Engskolen tree -->
+<g transform="translate(690,-24)"><path d="M275 -42 Q172 14 125 154" stroke="#86542a" stroke-width="20" fill="none" stroke-linecap="round"/><g fill="#82bf27" stroke="#4f9a26" stroke-width="2"><path d="M146 100 Q96 19 32 54 Q66 130 146 100Z"/><path d="M185 73 Q173 -3 115 -18 Q95 58 185 73Z"/><path d="M204 48 Q244 -20 291 10 Q278 80 204 48Z"/><path d="M128 145 Q65 99 27 132 Q55 207 128 145Z"/><path d="M245 55 Q285 31 330 57 Q295 116 245 55Z"/></g><g fill="#d8ed35"><path d="M131 93 Q80 55 56 85 Q94 139 131 93Z"/><path d="M212 45 Q228 0 255 7 Q250 56 212 45Z"/></g></g>
+<!-- blobs and decorative scribbles -->
+<path d="M166 110 C311 8 530 51 585 155 S781 268 761 422 C736 593 441 622 245 575 C61 530 24 224 166 110Z" fill="#c8f1ba" opacity=".75"/>
+<path d="M96 378 C34 287 138 194 264 247 C370 286 357 480 205 505 C146 517 104 442 96 378Z" fill="#ffe27e" opacity=".94"/>
+<path d="M505 341 C585 259 736 284 783 385 C846 522 682 655 542 583 C444 533 450 399 505 341Z" fill="#a0e9e8" opacity=".92"/>
+<path d="M356 499 C374 456 469 432 517 464 C553 483 567 549 527 590 C483 636 355 594 345 543Z" fill="#ffc2a2" opacity=".88"/>
+<path d="M140 385 Q208 344 284 403 T432 394 T633 498 T791 400" fill="none" stroke="#23894c" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round" opacity=".88"/>
+<g fill="none" stroke="#188455" stroke-width="6" stroke-linecap="round"><path d="M55 194 l-21 -17 M67 174 l-8 -25 M88 174 l7 -26"/><path d="M792 250 l25 -7 M800 268 l25 8 M785 225 l16 -18"/><path d="M440 636 l7 25 M460 633 l22 18"/></g>
+<g fill="#f8b900"><circle cx="272" cy="95" r="10"/><path d="M630 136 l10 -26 9 26 26 10 -26 10 -9 26 -10 -26 -26 -10Z"/></g>
+<!-- 3d printer behind KUBO -->
+<g transform="translate(345 206)" filter="url(#drop)">
+ <rect x="0" y="13" width="210" height="214" rx="23" fill="url(#print)" stroke="#0a323c" stroke-width="9"/>
+ <rect x="30" y="37" width="152" height="125" rx="11" fill="#d1f8f5" stroke="#82d4db" stroke-width="5"/>
+ <path d="M46 51 v97 M166 51 v97" stroke="#376e75" stroke-width="8"/>
+ <path d="M50 130 H165" stroke="#48626a" stroke-width="11"/>
+ <path d="M104 67 v35" stroke="#4b6971" stroke-width="10"/><path d="M89 106 l14 -18 14 18 -14 18Z" fill="#f4a64a" stroke="#e5891e" stroke-width="4"/>
+ <path d="M61 139 q42 -18 82 0 v11 H61Z" fill="#fecc63"/>
+ <rect x="17" y="178" width="175" height="37" rx="10" fill="#253a42"/><rect x="38" y="187" width="55" height="16" rx="5" fill="#6fe1c4"/><circle cx="166" cy="196" r="8" fill="#f7c045"/>
+ <rect x="67" y="-5" width="81" height="28" rx="11" fill="#213844"/>
+</g>
+<!-- Ozobot top right -->
+<g transform="translate(627 167)" filter="url(#drop)">
+ <ellipse cx="68" cy="156" rx="93" ry="22" fill="#2a756c" opacity=".13"/>
+ <ellipse cx="70" cy="99" rx="79" ry="73" fill="#162431" stroke="#0a171f" stroke-width="9"/>
+ <path d="M-7 92 C3 22 141 19 147 91 L132 114 C95 130 41 125 4 113Z" fill="url(#puck)" stroke="#667d8d" stroke-width="6"/>
+ <ellipse cx="70" cy="75" rx="57" ry="40" fill="#263e4b" stroke="#a7b8c5" stroke-width="5"/>
+ <path d="M26 78 Q70 34 111 78" stroke="#45c5f2" stroke-width="7" fill="none" opacity=".8"/>
+ <circle cx="69" cy="71" r="21" fill="#168bef"/><circle cx="69" cy="71" r="10" fill="#c4faff"/>
+ <rect x="16" y="118" width="110" height="18" rx="9" fill="#263642" stroke="#2bd7a4" stroke-width="5"/>
+ <rect x="18" y="16" width="102" height="17" rx="9" fill="#d5e5ec"/>
+</g>
+<g transform="translate(646 320) rotate(-6)"><rect x="0" y="0" width="144" height="51" rx="25" fill="#ffcd57"/><text x="72" y="34" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-weight="900" font-size="28" fill="#15382b">OZOBOT</text></g>
+<!-- Main KUBO -->
+<g transform="translate(100 265)" filter="url(#drop)">
+ <ellipse cx="155" cy="275" rx="151" ry="25" fill="#2b7e5c" opacity=".13"/>
+ <g><circle cx="46" cy="200" r="64" fill="#073c79" stroke="#072c62" stroke-width="8"/><circle cx="46" cy="200" r="45" fill="url(#wheel)" stroke="#80c4f7" stroke-width="6"/><circle cx="46" cy="200" r="16" fill="#165aaf" stroke="#0d3a86" stroke-width="6"/></g>
+ <g><circle cx="278" cy="200" r="64" fill="#073c79" stroke="#072c62" stroke-width="8"/><circle cx="278" cy="200" r="45" fill="url(#wheel)" stroke="#80c4f7" stroke-width="6"/><circle cx="278" cy="200" r="16" fill="#165aaf" stroke="#0d3a86" stroke-width="6"/></g>
+ <rect x="44" y="37" width="237" height="194" rx="40" fill="url(#kubo)" stroke="#c7d2dd" stroke-width="8"/>
+ <path d="M62 70 Q64 41 95 41 H232 Q262 41 265 70" fill="none" stroke="#fff" stroke-width="10"/>
+ <rect x="86" y="81" width="153" height="81" rx="26" fill="#e6f7fa"/>
+ <path d="M108 118 Q124 95 141 118" fill="none" stroke="#1774d3" stroke-width="8" stroke-linecap="round"/>
+ <path d="M180 118 Q196 95 213 118" fill="none" stroke="#1774d3" stroke-width="8" stroke-linecap="round"/>
+ <path d="M135 141 Q163 158 192 141" fill="none" stroke="#1774d3" stroke-width="5" stroke-linecap="round"/>
+ <rect x="53" y="170" width="217" height="19" rx="9" fill="#28bc5a" stroke="#37de73" stroke-width="4"/>
+ <rect x="120" y="23" width="83" height="18" rx="9" fill="#d7dfe7"/>
+</g>
+<g transform="translate(169 523) rotate(-5)"><rect x="0" width="194" height="59" rx="27" fill="#ff9b53"/><text x="97" y="40" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="37" font-weight="900" fill="#113c2b">KUBO</text></g>
+<!-- Blue-Bot -->
+<g transform="translate(544 462)" filter="url(#drop)">
+ <ellipse cx="115" cy="199" rx="130" ry="23" fill="#2d755c" opacity=".16"/>
+ <ellipse cx="22" cy="151" rx="31" ry="47" fill="#eeeef2" stroke="#96a9bb" stroke-width="7"/><ellipse cx="207" cy="151" rx="31" ry="47" fill="#eeeef2" stroke="#96a9bb" stroke-width="7"/>
+ <path d="M9 139 Q14 35 107 22 Q210 18 223 141 Q193 194 115 199 Q37 196 9 139Z" fill="url(#clear)" stroke="#95c7e8" stroke-width="8"/>
+ <path d="M40 145 Q63 103 110 89 Q161 99 192 145" fill="none" stroke="#fff" stroke-opacity=".86" stroke-width="6"/>
+ <rect x="68" y="41" width="37" height="28" rx="10" fill="#f36c23" stroke="#fbaf3f" stroke-width="4"/><rect x="116" y="41" width="37" height="28" rx="10" fill="#ffc12c" stroke="#ffdb77" stroke-width="4"/>
+ <rect x="165" y="62" width="32" height="29" rx="10" fill="#28ba66" stroke="#63e8a1" stroke-width="4"/><rect x="44" y="82" width="32" height="29" rx="10" fill="#297ef2" stroke="#7ebafa" stroke-width="4"/>
+ <ellipse cx="73" cy="125" rx="24" ry="31" fill="#fff" stroke="#b1c0d2" stroke-width="6"/><ellipse cx="146" cy="125" rx="24" ry="31" fill="#fff" stroke="#b1c0d2" stroke-width="6"/><circle cx="80" cy="134" r="9" fill="#172b48"/><circle cx="153" cy="134" r="9" fill="#172b48"/>
+ <path d="M95 160 Q110 171 126 160" fill="none" stroke="#23679c" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(589 660) rotate(3)"><rect x="0" width="207" height="56" rx="27" fill="#ffd14f"/><text x="103" y="38" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="34" font-weight="900" fill="#103b28">BLUE-BOT</text></g>
+<!-- doodle laptop bottom left -->
+<g transform="translate(77 635) rotate(-9)" filter="url(#small)"><path d="M10 4 Q10 -7 22 -7 H150 Q161 -7 161 4 V91 H10Z" fill="#164d54" stroke="#1d7a7f" stroke-width="5"/><path d="M24 8 H147 V75 H24Z" fill="url(#screen)"/><text x="84" y="56" font-size="38" font-family="monospace" font-weight="900" text-anchor="middle" fill="#00ab7b">&lt;/&gt;</text><path d="M0 93 H173 l19 23 H-17Z" fill="#aee1db" stroke="#197a76" stroke-width="5" stroke-linejoin="round"/></g>
+<!-- trails -->
+<g fill="none" stroke="#227c50" stroke-width="5" stroke-linecap="round"><path d="M800 545 q20 8 25 24 M816 543 q24 -3 31 1 M797 567 q13 18 8 35"/><path d="M403 154 l-5 -23 M423 154 l11 -23 M441 169 l23 -10"/></g>
+</svg>
